@@ -1,0 +1,31 @@
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+*.class
+*.jar
+*.war
+*.ear
+target/
+build/
+dist/
+
+# Lean build files
+lake-packages/
+.lake/
+build/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
